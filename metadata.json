@@ -1,0 +1,9 @@
+{
+  "name": "Copy of Muzamil PRo 9.6",
+  "description": "Muzamil PRo 9.6 is a versatile AI assistant designed with a mobile-first experience, offering a suite of tools including a chat assistant, image generator, text summarizer, and code generator to handle a wide range of tasks.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
